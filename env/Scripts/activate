@@ -35,7 +35,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="D:\cs3620\CS3620_CV_Generator\env"
+VIRTUAL_ENV="D:\cs3620\CS3620_Web_Scraper\env"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

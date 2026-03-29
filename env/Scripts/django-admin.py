@@ -1,4 +1,4 @@
-#!D:\cs3620\CS3620_CV_Generator\env\Scripts\python.exe
+#!D:\cs3620\CS3620_Web_Scraper\env\Scripts\python.exe
 from django.core import management
 
 if __name__ == "__main__":
